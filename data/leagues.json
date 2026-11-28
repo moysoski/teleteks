@@ -36,9 +36,9 @@
       "time": "2026-11-28T17:30:00Z",
       "home": "IPSWICH TOWN",
       "away": "ASTON VILLA",
-      "hs": 0,
-      "as": 0,
-      "status": "1H"
+      "hs": 2,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T12:00:00Z",
@@ -209,17 +209,17 @@
       "time": "2026-11-28T17:30:00Z",
       "home": "ELCHE",
       "away": "ATLETICO",
-      "hs": 0,
-      "as": 0,
-      "status": "1H"
+      "hs": 2,
+      "as": 3,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T20:00:00Z",
       "home": "REAL MADRID",
       "away": "ALAVES",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T13:00:00Z",
@@ -374,17 +374,17 @@
       "time": "2026-11-28T17:00:00Z",
       "home": "TORINO",
       "away": "LAZIO",
-      "hs": 0,
-      "as": 0,
-      "status": "1H"
+      "hs": 1,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T19:45:00Z",
       "home": "INTER",
       "away": "GENOA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 4,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T11:30:00Z",
@@ -571,9 +571,9 @@
       "time": "2026-11-28T17:30:00Z",
       "home": "STUTTGART",
       "away": "FRANKFURT",
-      "hs": 0,
-      "as": 0,
-      "status": "1H"
+      "hs": 2,
+      "as": 2,
+      "status": "2H"
      },
      {
       "time": "2026-11-29T14:30:00Z",
@@ -697,40 +697,40 @@
       "home": "ANGERS",
       "away": "LENS",
       "hs": 2,
-      "as": 1,
-      "status": "2H"
+      "as": 5,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T19:45:00Z",
       "home": "NICE",
       "away": "TROYES",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 4,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T19:45:00Z",
       "home": "PSG",
       "away": "LORIENT",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T19:45:00Z",
       "home": "LE HAVRE",
       "away": "STRASBOURG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 3,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T19:45:00Z",
       "home": "LE MANS",
       "away": "LILLE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:00:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-11-28T17:40:48.512Z"
+ "updated": "2026-11-28T23:45:38.939Z"
 }
