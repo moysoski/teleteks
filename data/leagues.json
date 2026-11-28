@@ -20,25 +20,25 @@
       "time": "2026-11-28T15:00:00Z",
       "home": "MAN UNITED",
       "away": "BRENTFORD",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 4,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T15:00:00Z",
       "home": "LEEDS",
       "away": "COVENTRY",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T17:30:00Z",
       "home": "IPSWICH TOWN",
       "away": "ASTON VILLA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-11-29T12:00:00Z",
@@ -193,25 +193,25 @@
       "time": "2026-11-28T13:00:00Z",
       "home": "REAL BETIS",
       "away": "RAYO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T15:15:00Z",
       "home": "MALAGA",
       "away": "ATH. BILBAO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 4,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T17:30:00Z",
       "home": "ELCHE",
       "away": "ATLETICO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-11-28T20:00:00Z",
@@ -366,17 +366,17 @@
       "time": "2026-11-28T14:00:00Z",
       "home": "FROSINONE",
       "away": "PARMA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T17:00:00Z",
       "home": "TORINO",
       "away": "LAZIO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-11-28T19:45:00Z",
@@ -539,41 +539,41 @@
       "time": "2026-11-28T14:30:00Z",
       "home": "MAINZ",
       "away": "UNION BERLIN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T14:30:00Z",
       "home": "HAMBURG",
       "away": "BAYERN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T14:30:00Z",
       "home": "PADERBORN",
       "away": "SCHALKE 04",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 8,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T14:30:00Z",
       "home": "KOLN",
       "away": "ELVERSBERG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 5,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-28T17:30:00Z",
       "home": "STUTTGART",
       "away": "FRANKFURT",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-11-29T14:30:00Z",
@@ -696,9 +696,9 @@
       "time": "2026-11-28T16:15:00Z",
       "home": "ANGERS",
       "away": "LENS",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "2H"
      },
      {
       "time": "2026-11-28T19:45:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-11-28T03:26:05.913Z"
+ "updated": "2026-11-28T17:40:48.512Z"
 }
