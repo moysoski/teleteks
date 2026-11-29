@@ -44,49 +44,49 @@
       "time": "2026-11-29T12:00:00Z",
       "home": "EVERTON",
       "away": "LIVERPOOL",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:05:00Z",
       "home": "FULHAM",
       "away": "BOURNEMOUTH",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:05:00Z",
       "home": "BRIGHTON",
       "away": "NEWCASTLE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:05:00Z",
       "home": "CR. PALACE",
       "away": "HULL CITY",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 3,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:05:00Z",
       "home": "SUNDERLAND",
       "away": "TOTTENHAM",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T16:30:00Z",
       "home": "ARSENAL",
       "away": "MAN CITY",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 2,
+      "status": "2H"
      }
     ],
     "13": [
@@ -225,25 +225,25 @@
       "time": "2026-11-29T13:00:00Z",
       "home": "VALENCIA",
       "away": "OSASUNA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T15:15:00Z",
       "home": "DEPORTIVO",
       "away": "BARCELONA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 5,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T17:30:00Z",
       "home": "CELTA",
       "away": "VILLARREAL",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "1H"
      },
      {
       "time": "2026-11-29T20:00:00Z",
@@ -390,25 +390,25 @@
       "time": "2026-11-29T11:30:00Z",
       "home": "UDINESE",
       "away": "FIORENTINA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:00:00Z",
       "home": "SASSUOLO",
       "away": "NAPOLI",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T17:00:00Z",
       "home": "ROMA",
       "away": "MONZA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "HT"
      },
      {
       "time": "2026-11-29T19:45:00Z",
@@ -573,23 +573,23 @@
       "away": "FRANKFURT",
       "hs": 2,
       "as": 2,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-11-29T14:30:00Z",
       "home": "FREIBURG",
       "away": "LEIPZIG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T16:30:00Z",
       "home": "HOFFENHEIM",
       "away": "AUGSBURG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 4,
+      "status": "2H"
      },
      {
       "time": "2026-11-29T18:30:00Z",
@@ -736,17 +736,17 @@
       "time": "2026-11-29T14:00:00Z",
       "home": "AUXERRE",
       "away": "MARSEILLE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-11-29T16:15:00Z",
       "home": "TOULOUSE",
       "away": "RENNES",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "2H"
      },
      {
       "time": "2026-11-29T19:45:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-11-28T23:45:38.939Z"
+ "updated": "2026-11-29T17:56:42.773Z"
 }
