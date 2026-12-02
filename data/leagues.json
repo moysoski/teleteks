@@ -4,99 +4,17 @@
    "id": 4328,
    "name": "АНГЛИЈА",
    "season": "2026-2027",
-   "lastRound": 12,
-   "nextRound": 13,
+   "lastRound": 13,
+   "nextRound": 14,
    "rounds": {
-    "12": [
-     {
-      "time": "2026-11-27T20:00:00Z",
-      "home": "NOTT'M FOR.",
-      "away": "CHELSEA",
-      "hs": 3,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T15:00:00Z",
-      "home": "MAN UNITED",
-      "away": "BRENTFORD",
-      "hs": 0,
-      "as": 4,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T15:00:00Z",
-      "home": "LEEDS",
-      "away": "COVENTRY",
-      "hs": 3,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T17:30:00Z",
-      "home": "IPSWICH TOWN",
-      "away": "ASTON VILLA",
-      "hs": 2,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T12:00:00Z",
-      "home": "EVERTON",
-      "away": "LIVERPOOL",
-      "hs": 1,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:05:00Z",
-      "home": "FULHAM",
-      "away": "BOURNEMOUTH",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:05:00Z",
-      "home": "BRIGHTON",
-      "away": "NEWCASTLE",
-      "hs": 0,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:05:00Z",
-      "home": "CR. PALACE",
-      "away": "HULL CITY",
-      "hs": 2,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:05:00Z",
-      "home": "SUNDERLAND",
-      "away": "TOTTENHAM",
-      "hs": 0,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T16:30:00Z",
-      "home": "ARSENAL",
-      "away": "MAN CITY",
-      "hs": 2,
-      "as": 2,
-      "status": "FT"
-     }
-    ],
     "13": [
      {
       "time": "2026-12-01T20:00:00Z",
       "home": "COVENTRY",
       "away": "IPSWICH TOWN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T19:30:00Z",
@@ -166,6 +84,88 @@
       "time": "2026-12-03T20:00:00Z",
       "home": "TOTTENHAM",
       "away": "FULHAM",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
+    ],
+    "14": [
+     {
+      "time": "2026-12-05T12:30:00Z",
+      "home": "CHELSEA",
+      "away": "LIVERPOOL",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-05T15:00:00Z",
+      "home": "MAN UNITED",
+      "away": "COVENTRY",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-05T15:00:00Z",
+      "home": "BOURNEMOUTH",
+      "away": "HULL CITY",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-05T15:00:00Z",
+      "home": "LEEDS",
+      "away": "IPSWICH TOWN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-05T15:00:00Z",
+      "home": "ASTON VILLA",
+      "away": "CR. PALACE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-05T17:30:00Z",
+      "home": "NOTT'M FOR.",
+      "away": "BRIGHTON",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-05T20:00:00Z",
+      "home": "BRENTFORD",
+      "away": "MAN CITY",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-06T14:00:00Z",
+      "home": "NEWCASTLE",
+      "away": "SUNDERLAND",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-06T14:00:00Z",
+      "home": "EVERTON",
+      "away": "FULHAM",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-06T16:30:00Z",
+      "home": "TOTTENHAM",
+      "away": "ARSENAL",
       "hs": null,
       "as": null,
       "status": "NS"
@@ -243,7 +243,7 @@
       "away": "VILLARREAL",
       "hs": 1,
       "as": 2,
-      "status": "NS"
+      "status": "FT"
      },
      {
       "time": "2026-11-29T20:00:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-11-30T22:41:23.368Z"
+ "updated": "2026-12-02T07:00:15.446Z"
 }
