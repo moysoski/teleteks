@@ -20,65 +20,65 @@
       "time": "2026-12-02T19:30:00Z",
       "home": "LIVERPOOL",
       "away": "SUNDERLAND",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T19:30:00Z",
       "home": "CHELSEA",
       "away": "CR. PALACE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T19:30:00Z",
       "home": "MAN CITY",
       "away": "LEEDS",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T19:30:00Z",
       "home": "HULL CITY",
       "away": "NOTT'M FOR.",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T20:15:00Z",
       "home": "NEWCASTLE",
       "away": "MAN UNITED",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T20:15:00Z",
       "home": "BOURNEMOUTH",
       "away": "BRIGHTON",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T20:15:00Z",
       "home": "BRENTFORD",
       "away": "ARSENAL",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-02T20:15:00Z",
       "home": "ASTON VILLA",
       "away": "EVERTON",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-03T20:00:00Z",
@@ -177,168 +177,168 @@
    "id": 4335,
    "name": "ШПАНИЈА",
    "season": "2026-2027",
-   "lastRound": 14,
-   "nextRound": 15,
+   "lastRound": 23,
+   "nextRound": 24,
    "rounds": {
-    "14": [
+    "23": [
      {
-      "time": "2026-11-27T20:00:00Z",
-      "home": "LEVANTE",
-      "away": "RACING",
-      "hs": 1,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T13:00:00Z",
-      "home": "REAL BETIS",
-      "away": "RAYO",
+      "time": "2026-12-02T18:00:00Z",
+      "home": "R. SOCIEDAD",
+      "away": "REAL MADRID",
       "hs": 0,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T15:15:00Z",
-      "home": "MALAGA",
-      "away": "ATH. BILBAO",
-      "hs": 3,
       "as": 4,
       "status": "FT"
      },
      {
-      "time": "2026-11-28T17:30:00Z",
-      "home": "ELCHE",
+      "time": "2026-12-02T20:30:00Z",
+      "home": "BARCELONA",
       "away": "ATLETICO",
       "hs": 2,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T20:00:00Z",
-      "home": "REAL MADRID",
-      "away": "ALAVES",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T13:00:00Z",
-      "home": "VALENCIA",
-      "away": "OSASUNA",
-      "hs": 1,
       "as": 1,
       "status": "FT"
      },
      {
-      "time": "2026-11-29T15:15:00Z",
-      "home": "DEPORTIVO",
-      "away": "BARCELONA",
-      "hs": 1,
-      "as": 5,
-      "status": "FT"
+      "time": "2027-02-07T16:00:00Z",
+      "home": "ATH. BILBAO",
+      "away": "OSASUNA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
      },
      {
-      "time": "2026-11-29T17:30:00Z",
-      "home": "CELTA",
-      "away": "VILLARREAL",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
+      "time": "2027-02-07T16:00:00Z",
+      "home": "VALENCIA",
+      "away": "RACING",
+      "hs": null,
+      "as": null,
+      "status": "NS"
      },
      {
-      "time": "2026-11-29T20:00:00Z",
-      "home": "R. SOCIEDAD",
-      "away": "SEVILLA",
-      "hs": 2,
-      "as": 4,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-30T20:00:00Z",
+      "time": "2027-02-07T16:00:00Z",
       "home": "ESPANYOL",
-      "away": "GETAFE",
-      "hs": 0,
-      "as": 0,
-      "status": "FT"
-     }
-    ],
-    "15": [
+      "away": "RAYO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
      {
-      "time": "2026-12-04T20:00:00Z",
+      "time": "2027-02-07T16:00:00Z",
       "home": "ALAVES",
-      "away": "ESPANYOL",
-      "hs": null,
-      "as": null,
-      "status": "NS"
-     },
-     {
-      "time": "2026-12-05T13:00:00Z",
-      "home": "RACING",
-      "away": "DEPORTIVO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
-     },
-     {
-      "time": "2026-12-05T15:15:00Z",
-      "home": "RAYO",
-      "away": "LEVANTE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
-     },
-     {
-      "time": "2026-12-05T17:30:00Z",
-      "home": "VILLARREAL",
-      "away": "R. SOCIEDAD",
-      "hs": null,
-      "as": null,
-      "status": "NS"
-     },
-     {
-      "time": "2026-12-05T20:00:00Z",
-      "home": "BARCELONA",
       "away": "CELTA",
       "hs": null,
       "as": null,
       "status": "NS"
      },
      {
-      "time": "2026-12-06T13:00:00Z",
-      "home": "OSASUNA",
-      "away": "ELCHE",
+      "time": "2027-02-07T16:00:00Z",
+      "home": "REAL BETIS",
+      "away": "SEVILLA",
       "hs": null,
       "as": null,
       "status": "NS"
      },
      {
-      "time": "2026-12-06T15:15:00Z",
-      "home": "ATH. BILBAO",
-      "away": "REAL MADRID",
+      "time": "2027-02-07T16:00:00Z",
+      "home": "DEPORTIVO",
+      "away": "MALAGA",
       "hs": null,
       "as": null,
       "status": "NS"
      },
      {
-      "time": "2026-12-06T17:30:00Z",
+      "time": "2027-02-07T16:00:00Z",
       "home": "GETAFE",
-      "away": "VALENCIA",
+      "away": "VILLARREAL",
       "hs": null,
       "as": null,
       "status": "NS"
      },
      {
-      "time": "2026-12-06T20:00:00Z",
-      "home": "ATLETICO",
+      "time": "2027-02-07T16:00:00Z",
+      "home": "ELCHE",
+      "away": "LEVANTE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
+    ],
+    "24": [
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "VALENCIA",
+      "away": "ALAVES",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "VILLARREAL",
+      "away": "BARCELONA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "SEVILLA",
+      "away": "ESPANYOL",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "CELTA",
+      "away": "RAYO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "LEVANTE",
+      "away": "MALAGA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "REAL MADRID",
+      "away": "ATH. BILBAO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "R. SOCIEDAD",
       "away": "REAL BETIS",
       "hs": null,
       "as": null,
       "status": "NS"
      },
      {
-      "time": "2026-12-07T20:00:00Z",
-      "home": "SEVILLA",
-      "away": "MALAGA",
+      "time": "2027-02-14T16:00:00Z",
+      "home": "OSASUNA",
+      "away": "ATLETICO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "ELCHE",
+      "away": "DEPORTIVO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-02-14T16:00:00Z",
+      "home": "RACING",
+      "away": "GETAFE",
       "hs": null,
       "as": null,
       "status": "NS"
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-02T07:00:15.446Z"
+ "updated": "2026-12-03T11:44:06.788Z"
 }
