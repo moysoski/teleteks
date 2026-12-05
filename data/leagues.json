@@ -350,99 +350,17 @@
    "id": 4332,
    "name": "ИТАЛИЈА",
    "season": "2026-2027",
-   "lastRound": 13,
-   "nextRound": 14,
+   "lastRound": 14,
+   "nextRound": 15,
    "rounds": {
-    "13": [
-     {
-      "time": "2026-11-27T19:45:00Z",
-      "home": "VENEZIA",
-      "away": "BOLOGNA",
-      "hs": 0,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T14:00:00Z",
-      "home": "FROSINONE",
-      "away": "PARMA",
-      "hs": 3,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T17:00:00Z",
-      "home": "TORINO",
-      "away": "LAZIO",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T19:45:00Z",
-      "home": "INTER",
-      "away": "GENOA",
-      "hs": 4,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T11:30:00Z",
-      "home": "UDINESE",
-      "away": "FIORENTINA",
-      "hs": 1,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:00:00Z",
-      "home": "SASSUOLO",
-      "away": "NAPOLI",
-      "hs": 0,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T17:00:00Z",
-      "home": "ROMA",
-      "away": "MONZA",
-      "hs": 4,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T19:45:00Z",
-      "home": "COMO",
-      "away": "JUVENTUS",
-      "hs": 3,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-30T17:30:00Z",
-      "home": "LECCE",
-      "away": "ATALANTA",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-30T19:45:00Z",
-      "home": "CAGLIARI",
-      "away": "MILAN",
-      "hs": 0,
-      "as": 1,
-      "status": "FT"
-     }
-    ],
     "14": [
      {
       "time": "2026-12-04T19:45:00Z",
       "home": "BOLOGNA",
       "away": "ROMA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T14:00:00Z",
@@ -516,6 +434,88 @@
       "as": null,
       "status": "NS"
      }
+    ],
+    "15": [
+     {
+      "time": "2026-12-11T19:45:00Z",
+      "home": "UDINESE",
+      "away": "FROSINONE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T14:00:00Z",
+      "home": "CAGLIARI",
+      "away": "VENEZIA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T17:00:00Z",
+      "home": "LECCE",
+      "away": "SASSUOLO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T19:45:00Z",
+      "home": "COMO",
+      "away": "BOLOGNA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T11:30:00Z",
+      "home": "LAZIO",
+      "away": "ROMA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T14:00:00Z",
+      "home": "INTER",
+      "away": "TORINO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T17:00:00Z",
+      "home": "PARMA",
+      "away": "FIORENTINA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T19:45:00Z",
+      "home": "NAPOLI",
+      "away": "MILAN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-14T17:30:00Z",
+      "home": "ATALANTA",
+      "away": "GENOA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-14T19:45:00Z",
+      "home": "JUVENTUS",
+      "away": "MONZA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
     ]
    }
   },
@@ -523,91 +523,17 @@
    "id": 4331,
    "name": "ГЕРМАНИЈА",
    "season": "2026-2027",
-   "lastRound": 11,
-   "nextRound": 12,
+   "lastRound": 12,
+   "nextRound": 13,
    "rounds": {
-    "11": [
-     {
-      "time": "2026-11-27T19:30:00Z",
-      "home": "WERDER",
-      "away": "M'GLADBACH",
-      "hs": 3,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T14:30:00Z",
-      "home": "MAINZ",
-      "away": "UNION BERLIN",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T14:30:00Z",
-      "home": "HAMBURG",
-      "away": "BAYERN",
-      "hs": 0,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T14:30:00Z",
-      "home": "PADERBORN",
-      "away": "SCHALKE 04",
-      "hs": 8,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T14:30:00Z",
-      "home": "KOLN",
-      "away": "ELVERSBERG",
-      "hs": 5,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T17:30:00Z",
-      "home": "STUTTGART",
-      "away": "FRANKFURT",
-      "hs": 2,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:30:00Z",
-      "home": "FREIBURG",
-      "away": "LEIPZIG",
-      "hs": 2,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T16:30:00Z",
-      "home": "HOFFENHEIM",
-      "away": "AUGSBURG",
-      "hs": 0,
-      "as": 4,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T18:30:00Z",
-      "home": "DORTMUND",
-      "away": "LEVERKUSEN",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
-     }
-    ],
     "12": [
      {
       "time": "2026-12-04T19:30:00Z",
       "home": "BAYERN",
       "away": "PADERBORN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T14:30:00Z",
@@ -673,6 +599,80 @@
       "as": null,
       "status": "NS"
      }
+    ],
+    "13": [
+     {
+      "time": "2026-12-11T19:30:00Z",
+      "home": "HAMBURG",
+      "away": "SCHALKE 04",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T14:30:00Z",
+      "home": "DORTMUND",
+      "away": "AUGSBURG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T14:30:00Z",
+      "home": "STUTTGART",
+      "away": "UNION BERLIN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T14:30:00Z",
+      "home": "PADERBORN",
+      "away": "ELVERSBERG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T14:30:00Z",
+      "home": "KOLN",
+      "away": "LEIPZIG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T17:30:00Z",
+      "home": "M'GLADBACH",
+      "away": "FRANKFURT",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T14:30:00Z",
+      "home": "MAINZ",
+      "away": "FREIBURG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T16:30:00Z",
+      "home": "HOFFENHEIM",
+      "away": "BAYERN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T18:30:00Z",
+      "home": "WERDER",
+      "away": "LEVERKUSEN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
     ]
    }
   },
@@ -680,91 +680,17 @@
    "id": 4334,
    "name": "ФРАНЦИЈА",
    "season": "2026-2027",
-   "lastRound": 12,
-   "nextRound": 13,
+   "lastRound": 13,
+   "nextRound": 14,
    "rounds": {
-    "12": [
-     {
-      "time": "2026-11-27T19:45:00Z",
-      "home": "BREST",
-      "away": "PARIS",
-      "hs": 1,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T16:15:00Z",
-      "home": "ANGERS",
-      "away": "LENS",
-      "hs": 2,
-      "as": 5,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T19:45:00Z",
-      "home": "NICE",
-      "away": "TROYES",
-      "hs": 4,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T19:45:00Z",
-      "home": "PSG",
-      "away": "LORIENT",
-      "hs": 2,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T19:45:00Z",
-      "home": "LE HAVRE",
-      "away": "STRASBOURG",
-      "hs": 1,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-28T19:45:00Z",
-      "home": "LE MANS",
-      "away": "LILLE",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T14:00:00Z",
-      "home": "AUXERRE",
-      "away": "MARSEILLE",
-      "hs": 0,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T16:15:00Z",
-      "home": "TOULOUSE",
-      "away": "RENNES",
-      "hs": 3,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-11-29T19:45:00Z",
-      "home": "LYON",
-      "away": "MONACO",
-      "hs": 1,
-      "as": 3,
-      "status": "FT"
-     }
-    ],
     "13": [
      {
       "time": "2026-12-04T19:45:00Z",
       "home": "TOULOUSE",
       "away": "PSG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T16:15:00Z",
@@ -826,6 +752,80 @@
       "time": "2026-12-06T19:45:00Z",
       "home": "MARSEILLE",
       "away": "NICE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
+    ],
+    "14": [
+     {
+      "time": "2026-12-11T19:45:00Z",
+      "home": "AUXERRE",
+      "away": "TOULOUSE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T16:15:00Z",
+      "home": "PSG",
+      "away": "PARIS",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T19:45:00Z",
+      "home": "ANGERS",
+      "away": "STRASBOURG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T19:45:00Z",
+      "home": "NICE",
+      "away": "LENS",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T19:45:00Z",
+      "home": "BREST",
+      "away": "TROYES",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-12T19:45:00Z",
+      "home": "LE HAVRE",
+      "away": "LE MANS",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T14:00:00Z",
+      "home": "LORIENT",
+      "away": "LILLE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T16:15:00Z",
+      "home": "RENNES",
+      "away": "MONACO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-13T19:45:00Z",
+      "home": "LYON",
+      "away": "MARSEILLE",
       "hs": null,
       "as": null,
       "status": "NS"
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-04T08:00:32.634Z"
+ "updated": "2026-12-05T01:02:40.224Z"
 }
