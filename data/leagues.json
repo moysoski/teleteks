@@ -68,25 +68,25 @@
       "time": "2026-12-06T14:00:00Z",
       "home": "NEWCASTLE",
       "away": "SUNDERLAND",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T14:00:00Z",
       "home": "EVERTON",
       "away": "FULHAM",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T16:30:00Z",
       "home": "TOTTENHAM",
       "away": "ARSENAL",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "2H"
      }
     ],
     "15": [
@@ -390,25 +390,25 @@
       "time": "2026-12-06T11:30:00Z",
       "home": "GENOA",
       "away": "TORINO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T14:00:00Z",
       "home": "LAZIO",
       "away": "ATALANTA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T17:00:00Z",
       "home": "JUVENTUS",
       "away": "UDINESE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "HT"
      },
      {
       "time": "2026-12-06T19:45:00Z",
@@ -587,17 +587,17 @@
       "time": "2026-12-06T14:30:00Z",
       "home": "SCHALKE 04",
       "away": "DORTMUND",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T16:30:00Z",
       "home": "ELVERSBERG",
       "away": "STUTTGART",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "2H"
      }
     ],
     "13": [
@@ -736,17 +736,17 @@
       "time": "2026-12-06T14:00:00Z",
       "home": "TROYES",
       "away": "LYON",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T16:15:00Z",
       "home": "RENNES",
       "away": "BREST",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 2,
+      "status": "2H"
      },
      {
       "time": "2026-12-06T19:45:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-06T00:13:07.447Z"
+ "updated": "2026-12-06T17:57:17.959Z"
 }
