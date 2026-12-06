@@ -22,7 +22,7 @@
       "away": "HULL CITY",
       "hs": 0,
       "as": 2,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-12-05T15:00:00Z",
@@ -46,7 +46,7 @@
       "away": "COVENTRY",
       "hs": 3,
       "as": 1,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-12-05T17:30:00Z",
@@ -54,15 +54,15 @@
       "away": "BRIGHTON",
       "hs": 0,
       "as": 0,
-      "status": "1H"
+      "status": "FT"
      },
      {
       "time": "2026-12-05T20:00:00Z",
       "home": "BRENTFORD",
       "away": "MAN CITY",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T14:00:00Z",
@@ -375,16 +375,16 @@
       "home": "FROSINONE",
       "away": "INTER",
       "hs": 4,
-      "as": 1,
-      "status": "HT"
+      "as": 4,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T19:45:00Z",
       "home": "NAPOLI",
       "away": "LECCE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T11:30:00Z",
@@ -579,9 +579,9 @@
       "time": "2026-12-05T17:30:00Z",
       "home": "FRANKFURT",
       "away": "WERDER",
-      "hs": 1,
+      "hs": 2,
       "as": 1,
-      "status": "1H"
+      "status": "FT"
      },
      {
       "time": "2026-12-06T14:30:00Z",
@@ -698,39 +698,39 @@
       "away": "AUXERRE",
       "hs": 1,
       "as": 1,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-12-05T19:45:00Z",
       "home": "MONACO",
       "away": "ANGERS",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T19:45:00Z",
       "home": "STRASBOURG",
       "away": "LORIENT",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T19:45:00Z",
       "home": "PARIS",
       "away": "LE MANS",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-05T19:45:00Z",
       "home": "LENS",
       "away": "LE HAVRE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T14:00:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-05T18:07:07.399Z"
+ "updated": "2026-12-06T00:13:07.447Z"
 }
