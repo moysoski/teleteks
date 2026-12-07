@@ -85,8 +85,8 @@
       "home": "TOTTENHAM",
       "away": "ARSENAL",
       "hs": 1,
-      "as": 0,
-      "status": "2H"
+      "as": 1,
+      "status": "FT"
      }
     ],
     "15": [
@@ -406,17 +406,17 @@
       "time": "2026-12-06T17:00:00Z",
       "home": "JUVENTUS",
       "away": "UDINESE",
-      "hs": 1,
+      "hs": 4,
       "as": 0,
-      "status": "HT"
+      "status": "FT"
      },
      {
       "time": "2026-12-06T19:45:00Z",
       "home": "MILAN",
       "away": "PARMA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-07T17:30:00Z",
@@ -595,9 +595,9 @@
       "time": "2026-12-06T16:30:00Z",
       "home": "ELVERSBERG",
       "away": "STUTTGART",
-      "hs": 3,
-      "as": 0,
-      "status": "2H"
+      "hs": 5,
+      "as": 2,
+      "status": "FT"
      }
     ],
     "13": [
@@ -744,17 +744,17 @@
       "time": "2026-12-06T16:15:00Z",
       "home": "RENNES",
       "away": "BREST",
-      "hs": 3,
-      "as": 2,
-      "status": "2H"
+      "hs": 4,
+      "as": 3,
+      "status": "FT"
      },
      {
       "time": "2026-12-06T19:45:00Z",
       "home": "MARSEILLE",
       "away": "NICE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "FT"
      }
     ],
     "14": [
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-06T17:57:17.959Z"
+ "updated": "2026-12-07T00:18:16.418Z"
 }
