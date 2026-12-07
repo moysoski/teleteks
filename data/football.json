@@ -1,7 +1,7 @@
 {
  "season": "2026-2027",
  "lastRound": 17,
- "nextRound": 17,
+ "nextRound": 18,
  "table": [
   {
    "team": "СТРУГА",
@@ -15,6 +15,17 @@
    "form": "ППИПП"
   },
   {
+   "team": "ВАРДАР",
+   "played": 17,
+   "won": 10,
+   "drawn": 3,
+   "lost": 4,
+   "gf": 23,
+   "ga": 14,
+   "points": 33,
+   "form": "ПИППП"
+  },
+  {
    "team": "ШКЕНДИЈА",
    "played": 17,
    "won": 9,
@@ -26,48 +37,37 @@
    "form": "ИНПНИ"
   },
   {
-   "team": "ВАРДАР",
-   "played": 16,
-   "won": 9,
-   "drawn": 3,
-   "lost": 4,
-   "gf": 21,
-   "ga": 14,
-   "points": 30,
-   "form": "ИПИПП"
-  },
-  {
    "team": "ТИКВЕШ",
-   "played": 16,
+   "played": 17,
    "won": 7,
    "drawn": 6,
-   "lost": 3,
+   "lost": 4,
    "gf": 29,
-   "ga": 13,
+   "ga": 15,
    "points": 27,
-   "form": "НППИИ"
+   "form": "ППИИИ"
   },
   {
    "team": "СИЛЕКС",
-   "played": 16,
-   "won": 6,
+   "played": 17,
+   "won": 7,
    "drawn": 6,
    "lost": 4,
-   "gf": 22,
+   "gf": 24,
    "ga": 13,
-   "points": 24,
-   "form": "НИНПП"
+   "points": 27,
+   "form": "ИНППП"
   },
   {
    "team": "Ш. ХАРАЧИНЕ",
-   "played": 16,
+   "played": 17,
    "won": 5,
    "drawn": 5,
-   "lost": 6,
+   "lost": 7,
    "gf": 11,
-   "ga": 17,
+   "ga": 19,
    "points": 20,
-   "form": "НПИНН"
+   "form": "ПИННИ"
   },
   {
    "team": "БАШКИМИ",
@@ -816,17 +816,17 @@
     "time": "2026-12-07T11:00:00Z",
     "home": "Ш. ХАРАЧИНЕ",
     "away": "ВАРДАР",
-    "hs": null,
-    "as": null,
-    "status": "NS"
+    "hs": 0,
+    "as": 2,
+    "status": "FT"
    },
    {
     "time": "2026-12-07T12:00:00Z",
     "home": "ТИКВЕШ",
     "away": "СИЛЕКС",
-    "hs": null,
-    "as": null,
-    "status": "NS"
+    "hs": 0,
+    "as": 2,
+    "status": "FT"
    }
   ],
   "18": [
@@ -879,5 +879,5 @@
   "17": "2026-12-07",
   "18": "2026-12-07"
  },
- "updated": "2026-12-07T00:14:21.791Z"
+ "updated": "2026-12-07T22:52:55.336Z"
 }

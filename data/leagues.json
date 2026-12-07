@@ -422,17 +422,17 @@
       "time": "2026-12-07T17:30:00Z",
       "home": "VENEZIA",
       "away": "SASSUOLO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-07T19:45:00Z",
       "home": "FIORENTINA",
       "away": "CAGLIARI",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 1,
+      "status": "FT"
      }
     ],
     "15": [
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-07T00:18:16.418Z"
+ "updated": "2026-12-07T22:56:50.394Z"
 }
