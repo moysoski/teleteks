@@ -1,90 +1,90 @@
 {
- "date": "2026-12-09",
- "prevDate": "2026-12-08",
+ "date": "2026-12-10",
+ "prevDate": "2026-12-09",
  "rates": [
   {
    "code": "EUR",
    "name": "ЕВРО",
    "unit": 1,
-   "rate": 61.6538,
-   "change": 0
+   "rate": 61.6366,
+   "change": -0.0172
   },
   {
    "code": "USD",
    "name": "САД ДОЛАР",
    "unit": 1,
-   "rate": 56.7453,
-   "change": 0
+   "rate": 56.6513,
+   "change": -0.094
   },
   {
    "code": "CHF",
    "name": "ШВАЈЦАРСКИ ФРАНК",
    "unit": 1,
-   "rate": 66.588,
-   "change": 0
+   "rate": 66.2545,
+   "change": -0.3335
   },
   {
    "code": "GBP",
    "name": "БРИТАНСКА ФУНТА",
    "unit": 1,
-   "rate": 73.6869,
-   "change": 0
+   "rate": 73.9137,
+   "change": 0.2268
   },
   {
    "code": "AUD",
    "name": "АВСТРАЛИСКИ ДОЛАР",
    "unit": 1,
-   "rate": 37.4067,
-   "change": 0
+   "rate": 37.3397,
+   "change": -0.067
   },
   {
    "code": "BRL",
    "name": "БРАЗИЛСКИ РЕАЛ",
    "unit": 1,
-   "rate": 9.9767,
-   "change": 0
+   "rate": 9.9586,
+   "change": -0.0181
   },
   {
    "code": "CAD",
    "name": "КАНАДСКИ ДОЛАР",
    "unit": 1,
-   "rate": 39.9131,
-   "change": 0
+   "rate": 39.7887,
+   "change": -0.1244
   },
   {
    "code": "CNY",
    "name": "КИНЕСКИ ЈУАН",
    "unit": 1,
-   "rate": 8.513,
-   "change": 0
+   "rate": 8.4879,
+   "change": -0.0251
   },
   {
    "code": "CZK",
    "name": "ЧЕШКА КРУНА",
    "unit": 1,
-   "rate": 2.5281,
-   "change": 0
+   "rate": 2.5206,
+   "change": -0.0075
   },
   {
    "code": "DKK",
    "name": "ДАНСКА КРУНА",
    "unit": 1,
-   "rate": 8.2498,
-   "change": 0
+   "rate": 8.2466,
+   "change": -0.0032
   },
   {
    "code": "HKD",
    "name": "ХОНГКОНШКИ ДОЛАР",
    "unit": 1,
-   "rate": 7.2435,
-   "change": 0
+   "rate": 7.2374,
+   "change": -0.0061
   },
   {
    "code": "HUF",
    "name": "УНГАРСКА ФОРИНТА",
    "unit": 1,
-   "rate": 0.1669,
-   "change": 0
+   "rate": 0.1675,
+   "change": 0.0006
   },
   {
    "code": "IDR",
@@ -97,128 +97,128 @@
    "code": "ILS",
    "name": "ИЗРАЕЛСКИ ШЕКЕЛ",
    "unit": 1,
-   "rate": 17.2121,
-   "change": 0
+   "rate": 17.2894,
+   "change": 0.0773
   },
   {
    "code": "INR",
    "name": "ИНДИСКА РУПИЈА",
    "unit": 1,
-   "rate": 0.6119,
-   "change": 0
+   "rate": 0.6125,
+   "change": 0.0006
   },
   {
    "code": "JPY",
    "name": "ЈАПОНСКИ ЈЕН",
    "unit": 1,
-   "rate": 0.3537,
-   "change": 0
+   "rate": 0.3514,
+   "change": -0.0023
   },
   {
    "code": "KRW",
    "name": "ЈУЖНОКОРЕЈСКИ ВОН",
    "unit": 1,
-   "rate": 0.0432,
-   "change": 0
+   "rate": 0.0429,
+   "change": -0.0003
   },
   {
    "code": "MXN",
    "name": "МЕКСИКАНСКО ПЕСО",
    "unit": 1,
-   "rate": 2.8653,
-   "change": 0
+   "rate": 2.8617,
+   "change": -0.0036
   },
   {
    "code": "MYR",
    "name": "МАЛЕЗИСКИ РИНГИТ",
    "unit": 1,
-   "rate": 13.6309,
-   "change": 0
+   "rate": 13.7056,
+   "change": 0.0747
   },
   {
    "code": "NOK",
    "name": "НОРВЕШКА КРУНА",
    "unit": 1,
-   "rate": 5.7384,
-   "change": 0
+   "rate": 5.7588,
+   "change": 0.0204
   },
   {
    "code": "NZD",
    "name": "НОВОЗЕЛАНДСКИ ДОЛАР",
    "unit": 1,
-   "rate": 30.6446,
-   "change": 0
+   "rate": 30.7614,
+   "change": 0.1168
   },
   {
    "code": "PHP",
    "name": "ФИЛИПИНСКО ПЕСО",
    "unit": 1,
-   "rate": 0.8843,
-   "change": 0
+   "rate": 0.883,
+   "change": -0.0013
   },
   {
    "code": "PLN",
    "name": "ПОЛСКА ЗЛОТА",
    "unit": 1,
-   "rate": 13.9173,
-   "change": 0
+   "rate": 13.8515,
+   "change": -0.0658
   },
   {
    "code": "RON",
    "name": "РОМАНСКИ ЛЕУ",
    "unit": 1,
-   "rate": 11.526,
-   "change": 0
+   "rate": 11.523,
+   "change": -0.003
   },
   {
    "code": "RSD",
    "name": "СРПСКИ ДИНАР",
    "unit": 1,
-   "rate": 0.5242,
-   "change": 0
+   "rate": 0.5236,
+   "change": -0.0006
   },
   {
    "code": "RUB",
    "name": "РУСКА РУБЉА",
    "unit": 1,
-   "rate": 0.6824,
-   "change": 0
+   "rate": 0.6884,
+   "change": 0.006
   },
   {
    "code": "SEK",
    "name": "ШВЕДСКА КРУНА",
    "unit": 1,
-   "rate": 5.4979,
-   "change": 0
+   "rate": 5.4822,
+   "change": -0.0157
   },
   {
    "code": "SGD",
    "name": "СИНГАПУРСКИ ДОЛАР",
    "unit": 1,
-   "rate": 43.8786,
-   "change": 0
+   "rate": 43.8258,
+   "change": -0.0528
   },
   {
    "code": "THB",
    "name": "ТАЈЛАНДСКИ БАХТ",
    "unit": 1,
-   "rate": 1.6761,
-   "change": 0
+   "rate": 1.6721,
+   "change": -0.004
   },
   {
    "code": "TRY",
    "name": "ТУРСКА ЛИРА",
    "unit": 1,
-   "rate": 1.1122,
-   "change": 0
+   "rate": 1.1092,
+   "change": -0.003
   },
   {
    "code": "ZAR",
    "name": "ЈУЖНОАФРИКАНСКИ РАНД",
    "unit": 1,
-   "rate": 3.262,
-   "change": 0
+   "rate": 3.256,
+   "change": -0.006
   }
  ],
- "updated": "2026-12-07T18:12:10.757Z"
+ "updated": "2026-12-09T19:51:36.564Z"
 }
