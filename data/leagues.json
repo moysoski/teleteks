@@ -44,41 +44,41 @@
       "time": "2026-12-13T14:00:00Z",
       "home": "ARSENAL",
       "away": "BOURNEMOUTH",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 4,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T14:00:00Z",
       "home": "BRIGHTON",
       "away": "EVERTON",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T14:00:00Z",
       "home": "SUNDERLAND",
       "away": "NOTT'M FOR.",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T16:30:00Z",
       "home": "COVENTRY",
       "away": "ASTON VILLA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 6,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T19:00:00Z",
       "home": "CR. PALACE",
       "away": "MAN UNITED",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-14T20:00:00Z",
@@ -390,33 +390,33 @@
       "time": "2026-12-13T11:30:00Z",
       "home": "LAZIO",
       "away": "ROMA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T14:00:00Z",
       "home": "INTER",
       "away": "TORINO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 3,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T17:00:00Z",
       "home": "PARMA",
       "away": "FIORENTINA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T19:45:00Z",
       "home": "NAPOLI",
       "away": "MILAN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-14T17:30:00Z",
@@ -579,25 +579,25 @@
       "time": "2026-12-13T14:30:00Z",
       "home": "MAINZ",
       "away": "FREIBURG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 4,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T16:30:00Z",
       "home": "HOFFENHEIM",
       "away": "BAYERN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T18:30:00Z",
       "home": "WERDER",
       "away": "LEVERKUSEN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 3,
+      "status": "FT"
      }
     ],
     "14": [
@@ -736,25 +736,25 @@
       "time": "2026-12-13T14:00:00Z",
       "home": "LORIENT",
       "away": "LILLE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T16:15:00Z",
       "home": "RENNES",
       "away": "MONACO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 4,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-13T19:45:00Z",
       "home": "LYON",
       "away": "MARSEILLE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 2,
+      "status": "FT"
      }
     ],
     "15": [
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-13T01:15:23.476Z"
+ "updated": "2026-12-14T00:59:33.269Z"
 }
