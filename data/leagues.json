@@ -84,9 +84,9 @@
       "time": "2026-12-14T20:00:00Z",
       "home": "HULL CITY",
       "away": "TOTTENHAM",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 0,
+      "status": "FT"
      }
     ],
     "16": [
@@ -422,17 +422,17 @@
       "time": "2026-12-14T17:30:00Z",
       "home": "ATALANTA",
       "away": "GENOA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-14T19:45:00Z",
       "home": "JUVENTUS",
       "away": "MONZA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 2,
+      "status": "FT"
      }
     ],
     "16": [
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-14T00:59:33.269Z"
+ "updated": "2026-12-15T06:44:04.385Z"
 }
