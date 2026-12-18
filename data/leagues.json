@@ -350,107 +350,25 @@
    "id": 4332,
    "name": "ИТАЛИЈА",
    "season": "2026-2027",
-   "lastRound": 15,
-   "nextRound": 16,
+   "lastRound": 16,
+   "nextRound": 17,
    "rounds": {
-    "15": [
-     {
-      "time": "2026-12-11T19:45:00Z",
-      "home": "UDINESE",
-      "away": "FROSINONE",
-      "hs": 2,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T14:00:00Z",
-      "home": "CAGLIARI",
-      "away": "VENEZIA",
-      "hs": 0,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T17:00:00Z",
-      "home": "LECCE",
-      "away": "SASSUOLO",
-      "hs": 0,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T19:45:00Z",
-      "home": "COMO",
-      "away": "BOLOGNA",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T11:30:00Z",
-      "home": "LAZIO",
-      "away": "ROMA",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T14:00:00Z",
-      "home": "INTER",
-      "away": "TORINO",
-      "hs": 3,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T17:00:00Z",
-      "home": "PARMA",
-      "away": "FIORENTINA",
-      "hs": 1,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T19:45:00Z",
-      "home": "NAPOLI",
-      "away": "MILAN",
-      "hs": 1,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-14T17:30:00Z",
-      "home": "ATALANTA",
-      "away": "GENOA",
-      "hs": 3,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-14T19:45:00Z",
-      "home": "JUVENTUS",
-      "away": "MONZA",
-      "hs": 1,
-      "as": 2,
-      "status": "FT"
-     }
-    ],
     "16": [
      {
       "time": "2026-12-18T17:30:00Z",
       "home": "FROSINONE",
       "away": "LAZIO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 6,
+      "status": "FT"
      },
      {
       "time": "2026-12-18T19:45:00Z",
       "home": "LECCE",
       "away": "INTER",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 5,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T14:00:00Z",
@@ -516,6 +434,88 @@
       "as": null,
       "status": "NS"
      }
+    ],
+    "17": [
+     {
+      "time": "2027-01-02T11:30:00Z",
+      "home": "CAGLIARI",
+      "away": "GENOA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-02T14:00:00Z",
+      "home": "FIORENTINA",
+      "away": "LAZIO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-02T14:00:00Z",
+      "home": "TORINO",
+      "away": "VENEZIA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-02T17:00:00Z",
+      "home": "ROMA",
+      "away": "FROSINONE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-02T19:45:00Z",
+      "home": "MONZA",
+      "away": "MILAN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-03T11:30:00Z",
+      "home": "INTER",
+      "away": "SASSUOLO",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-03T14:00:00Z",
+      "home": "UDINESE",
+      "away": "ATALANTA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-03T14:00:00Z",
+      "home": "COMO",
+      "away": "LECCE",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-03T17:00:00Z",
+      "home": "PARMA",
+      "away": "NAPOLI",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-03T19:45:00Z",
+      "home": "BOLOGNA",
+      "away": "JUVENTUS",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
     ]
    }
   },
@@ -523,91 +523,17 @@
    "id": 4331,
    "name": "ГЕРМАНИЈА",
    "season": "2026-2027",
-   "lastRound": 13,
-   "nextRound": 14,
+   "lastRound": 14,
+   "nextRound": 15,
    "rounds": {
-    "13": [
-     {
-      "time": "2026-12-11T19:30:00Z",
-      "home": "HAMBURG",
-      "away": "SCHALKE 04",
-      "hs": 1,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T14:30:00Z",
-      "home": "DORTMUND",
-      "away": "AUGSBURG",
-      "hs": 4,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T14:30:00Z",
-      "home": "STUTTGART",
-      "away": "UNION BERLIN",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T14:30:00Z",
-      "home": "PADERBORN",
-      "away": "ELVERSBERG",
-      "hs": 1,
-      "as": 4,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T14:30:00Z",
-      "home": "KOLN",
-      "away": "LEIPZIG",
-      "hs": 4,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T17:30:00Z",
-      "home": "M'GLADBACH",
-      "away": "FRANKFURT",
-      "hs": 2,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T14:30:00Z",
-      "home": "MAINZ",
-      "away": "FREIBURG",
-      "hs": 1,
-      "as": 4,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T16:30:00Z",
-      "home": "HOFFENHEIM",
-      "away": "BAYERN",
-      "hs": 3,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T18:30:00Z",
-      "home": "WERDER",
-      "away": "LEVERKUSEN",
-      "hs": 0,
-      "as": 3,
-      "status": "FT"
-     }
-    ],
     "14": [
      {
       "time": "2026-12-18T19:30:00Z",
       "home": "BAYERN",
       "away": "WERDER",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T14:30:00Z",
@@ -669,6 +595,80 @@
       "time": "2026-12-20T18:30:00Z",
       "home": "SCHALKE 04",
       "away": "M'GLADBACH",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
+    ],
+    "15": [
+     {
+      "time": "2027-01-08T19:30:00Z",
+      "home": "DORTMUND",
+      "away": "MAINZ",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-09T14:30:00Z",
+      "home": "HOFFENHEIM",
+      "away": "ELVERSBERG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-09T14:30:00Z",
+      "home": "FRANKFURT",
+      "away": "SCHALKE 04",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-09T14:30:00Z",
+      "home": "STUTTGART",
+      "away": "AUGSBURG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-09T14:30:00Z",
+      "home": "PADERBORN",
+      "away": "LEIPZIG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-09T14:30:00Z",
+      "home": "KOLN",
+      "away": "FREIBURG",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-09T17:30:00Z",
+      "home": "M'GLADBACH",
+      "away": "BAYERN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-10T14:30:00Z",
+      "home": "WERDER",
+      "away": "UNION BERLIN",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2027-01-10T16:30:00Z",
+      "home": "HAMBURG",
+      "away": "LEVERKUSEN",
       "hs": null,
       "as": null,
       "status": "NS"
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-15T06:44:04.385Z"
+ "updated": "2026-12-18T22:03:36.523Z"
 }
