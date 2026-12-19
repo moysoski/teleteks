@@ -4,99 +4,17 @@
    "id": 4328,
    "name": "АНГЛИЈА",
    "season": "2026-2027",
-   "lastRound": 15,
-   "nextRound": 16,
+   "lastRound": 16,
+   "nextRound": 17,
    "rounds": {
-    "15": [
-     {
-      "time": "2026-12-12T15:00:00Z",
-      "home": "FULHAM",
-      "away": "BRENTFORD",
-      "hs": 0,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T15:00:00Z",
-      "home": "LIVERPOOL",
-      "away": "LEEDS",
-      "hs": 0,
-      "as": 0,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T15:00:00Z",
-      "home": "IPSWICH TOWN",
-      "away": "NEWCASTLE",
-      "hs": 0,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-12T17:30:00Z",
-      "home": "MAN CITY",
-      "away": "CHELSEA",
-      "hs": 3,
-      "as": 3,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T14:00:00Z",
-      "home": "ARSENAL",
-      "away": "BOURNEMOUTH",
-      "hs": 4,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T14:00:00Z",
-      "home": "BRIGHTON",
-      "away": "EVERTON",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T14:00:00Z",
-      "home": "SUNDERLAND",
-      "away": "NOTT'M FOR.",
-      "hs": 2,
-      "as": 2,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T16:30:00Z",
-      "home": "COVENTRY",
-      "away": "ASTON VILLA",
-      "hs": 0,
-      "as": 6,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-13T19:00:00Z",
-      "home": "CR. PALACE",
-      "away": "MAN UNITED",
-      "hs": 2,
-      "as": 1,
-      "status": "FT"
-     },
-     {
-      "time": "2026-12-14T20:00:00Z",
-      "home": "HULL CITY",
-      "away": "TOTTENHAM",
-      "hs": 2,
-      "as": 0,
-      "status": "FT"
-     }
-    ],
     "16": [
      {
       "time": "2026-12-19T12:30:00Z",
       "home": "BRENTFORD",
       "away": "NEWCASTLE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 4,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T15:00:00Z",
@@ -166,6 +84,88 @@
       "time": "2026-12-21T20:00:00Z",
       "home": "CHELSEA",
       "away": "ASTON VILLA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     }
+    ],
+    "17": [
+     {
+      "time": "2026-12-26T12:30:00Z",
+      "home": "ASTON VILLA",
+      "away": "LEEDS",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-26T15:00:00Z",
+      "home": "FULHAM",
+      "away": "BRIGHTON",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-26T15:00:00Z",
+      "home": "EVERTON",
+      "away": "SUNDERLAND",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-26T15:00:00Z",
+      "home": "TOTTENHAM",
+      "away": "BOURNEMOUTH",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-26T15:00:00Z",
+      "home": "IPSWICH TOWN",
+      "away": "BRENTFORD",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-26T17:30:00Z",
+      "home": "HULL CITY",
+      "away": "LIVERPOOL",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-26T20:00:00Z",
+      "home": "NEWCASTLE",
+      "away": "MAN CITY",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-27T14:00:00Z",
+      "home": "COVENTRY",
+      "away": "CHELSEA",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-27T16:30:00Z",
+      "home": "MAN UNITED",
+      "away": "NOTT'M FOR.",
+      "hs": null,
+      "as": null,
+      "status": "NS"
+     },
+     {
+      "time": "2026-12-27T19:00:00Z",
+      "home": "CR. PALACE",
+      "away": "ARSENAL",
       "hs": null,
       "as": null,
       "status": "NS"
@@ -374,9 +374,9 @@
       "time": "2026-12-19T14:00:00Z",
       "home": "SASSUOLO",
       "away": "PARMA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "HT"
      },
      {
       "time": "2026-12-19T17:00:00Z",
@@ -539,33 +539,33 @@
       "time": "2026-12-19T14:30:00Z",
       "home": "MAINZ",
       "away": "KOLN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "1H"
      },
      {
       "time": "2026-12-19T14:30:00Z",
       "home": "LEVERKUSEN",
       "away": "FRANKFURT",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-12-19T14:30:00Z",
       "home": "AUGSBURG",
       "away": "PADERBORN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 1,
+      "status": "1H"
      },
      {
       "time": "2026-12-19T14:30:00Z",
       "home": "ELVERSBERG",
       "away": "HAMBURG",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-12-19T17:30:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-18T22:03:36.523Z"
+ "updated": "2026-12-19T15:03:14.440Z"
 }
