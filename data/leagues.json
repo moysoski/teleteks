@@ -20,33 +20,33 @@
       "time": "2026-12-19T15:00:00Z",
       "home": "BOURNEMOUTH",
       "away": "COVENTRY",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T15:00:00Z",
       "home": "MAN CITY",
       "away": "HULL CITY",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T15:00:00Z",
       "home": "LEEDS",
       "away": "FULHAM",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 0,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T17:30:00Z",
       "home": "LIVERPOOL",
       "away": "TOTTENHAM",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T14:00:00Z",
@@ -374,17 +374,17 @@
       "time": "2026-12-19T14:00:00Z",
       "home": "SASSUOLO",
       "away": "PARMA",
-      "hs": 0,
+      "hs": 4,
       "as": 1,
-      "status": "HT"
+      "status": "FT"
      },
      {
       "time": "2026-12-19T17:00:00Z",
       "home": "MILAN",
       "away": "COMO",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T19:45:00Z",
@@ -540,40 +540,40 @@
       "home": "MAINZ",
       "away": "KOLN",
       "hs": 2,
-      "as": 1,
-      "status": "1H"
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T14:30:00Z",
       "home": "LEVERKUSEN",
       "away": "FRANKFURT",
-      "hs": 1,
-      "as": 0,
-      "status": "1H"
+      "hs": 4,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T14:30:00Z",
       "home": "AUGSBURG",
       "away": "PADERBORN",
-      "hs": 0,
-      "as": 1,
-      "status": "1H"
+      "hs": 3,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T14:30:00Z",
       "home": "ELVERSBERG",
       "away": "HAMBURG",
-      "hs": 0,
-      "as": 0,
-      "status": "1H"
+      "hs": 1,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-19T17:30:00Z",
       "home": "LEIPZIG",
       "away": "DORTMUND",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T14:30:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-19T15:03:14.440Z"
+ "updated": "2026-12-19T19:11:07.827Z"
 }
