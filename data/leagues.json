@@ -52,33 +52,33 @@
       "time": "2026-12-20T14:00:00Z",
       "home": "BRIGHTON",
       "away": "IPSWICH TOWN",
-      "hs": 1,
+      "hs": 4,
       "as": 0,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "NOTT'M FOR.",
       "away": "EVERTON",
-      "hs": 1,
-      "as": 0,
-      "status": "2H"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "SUNDERLAND",
       "away": "CR. PALACE",
-      "hs": 0,
+      "hs": 2,
       "as": 2,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-12-20T16:30:00Z",
       "home": "ARSENAL",
       "away": "MAN UNITED",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 3,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-21T20:00:00Z",
@@ -408,31 +408,31 @@
       "away": "CAGLIARI",
       "hs": 1,
       "as": 0,
-      "status": "2H"
+      "status": "FT"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "VENEZIA",
       "away": "MONZA",
       "hs": 1,
-      "as": 1,
-      "status": "2H"
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-20T17:00:00Z",
       "home": "GENOA",
       "away": "UDINESE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "FT"
      },
      {
       "time": "2026-12-20T19:45:00Z",
       "home": "ATALANTA",
       "away": "NAPOLI",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 2,
+      "status": "2H"
      }
     ],
     "17": [
@@ -579,25 +579,25 @@
       "time": "2026-12-20T14:30:00Z",
       "home": "FREIBURG",
       "away": "STUTTGART",
-      "hs": 1,
-      "as": 0,
-      "status": "1H"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      },
      {
       "time": "2026-12-20T16:30:00Z",
       "home": "UNION BERLIN",
       "away": "HOFFENHEIM",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 5,
+      "status": "FT"
      },
      {
       "time": "2026-12-20T18:30:00Z",
       "home": "SCHALKE 04",
       "away": "M'GLADBACH",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 2,
+      "as": 1,
+      "status": "FT"
      }
     ],
     "15": [
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-20T15:19:12.694Z"
+ "updated": "2026-12-20T21:41:38.802Z"
 }
