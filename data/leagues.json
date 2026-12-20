@@ -52,25 +52,25 @@
       "time": "2026-12-20T14:00:00Z",
       "home": "BRIGHTON",
       "away": "IPSWICH TOWN",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "NOTT'M FOR.",
       "away": "EVERTON",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "SUNDERLAND",
       "away": "CR. PALACE",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T16:30:00Z",
@@ -398,25 +398,25 @@
       "time": "2026-12-20T11:30:00Z",
       "home": "FIORENTINA",
       "away": "BOLOGNA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 3,
+      "status": "FT"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "TORINO",
       "away": "CAGLIARI",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T14:00:00Z",
       "home": "VENEZIA",
       "away": "MONZA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 1,
+      "status": "2H"
      },
      {
       "time": "2026-12-20T17:00:00Z",
@@ -579,9 +579,9 @@
       "time": "2026-12-20T14:30:00Z",
       "home": "FREIBURG",
       "away": "STUTTGART",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 1,
+      "as": 0,
+      "status": "1H"
      },
      {
       "time": "2026-12-20T16:30:00Z",
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-19T23:56:23.954Z"
+ "updated": "2026-12-20T15:19:12.694Z"
 }
