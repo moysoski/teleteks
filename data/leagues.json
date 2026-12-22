@@ -84,9 +84,9 @@
       "time": "2026-12-21T20:00:00Z",
       "home": "CHELSEA",
       "away": "ASTON VILLA",
-      "hs": null,
-      "as": null,
-      "status": "NS"
+      "hs": 0,
+      "as": 2,
+      "status": "FT"
      }
     ],
     "17": [
@@ -1135,5 +1135,5 @@
    }
   }
  ],
- "updated": "2026-12-21T19:02:07.175Z"
+ "updated": "2026-12-22T02:44:48.139Z"
 }
