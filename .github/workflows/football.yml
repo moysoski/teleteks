@@ -1,9 +1,9 @@
 name: Football
 
 on:
-  schedule:
-    # every 3 hours during the day (not live)
-    - cron: '15 9-21/3 * * *'
+  # paused: the project is not public yet. To resume, add back:
+  #   schedule:
+  #     - cron: '15 9-21/3 * * *'
   workflow_dispatch:
 
 permissions:

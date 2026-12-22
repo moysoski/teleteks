@@ -3,9 +3,9 @@ name: Source health check
 # Every morning: are all data sources reachable, still free and in the expected format,
 # and is data/ fresh? On failure an issue is opened (GitHub e-mails it); it is closed when all is well again.
 on:
-  schedule:
-    # 05:30 UTC = 06:30 / 07:30 in Skopje
-    - cron: '30 5 * * *'
+  # paused: the project is not public yet. To resume, add back:
+  #   schedule:
+  #     - cron: '30 5 * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,9 +1,9 @@
 name: Rates, lotto
 
 on:
-  schedule:
-    # NBRM publishes tomorrow's list in the afternoon; Lotto 7 is drawn in the evening
-    - cron: '0 6,15,21 * * *'
+  # paused: the project is not public yet. To resume, add back:
+  #   schedule:
+  #     - cron: '0 6,15,21 * * *'
   workflow_dispatch:
 
 permissions:
